@@ -64,10 +64,10 @@
     yargs "18.1.0"
     zod "4.6.6"
 
-"@angular/common@20.3.28":
-  version "20.3.28"
-  resolved "https://registry.yarnpkg.com/@angular/common/-/common-20.3.28.tgz#c3b639fe112b62498913cdca8b82330d469df8ef"
-  integrity sha512-vvMrBI0POHYeUE8EnN4ohYOqLkmZXI6oKJnMvarfukySnw7mZ4VuY4DNAnRSbEZEqO55sOmVCQ7jbxDDt34tZw==
+"@angular/common@20.3.36":
+  version "20.3.36"
+  resolved "https://registry.yarnpkg.com/@angular/common/-/common-20.3.36.tgz#2ac501a4ddcef1afc106bca43955fd26e027ab63"
+  integrity sha512-XeVIBQLFkJBOgT7J70iG5SmlfDI/ad1a4iNZupHA3L7ro0YtAhtkpag4/iVvQMl1ZzeEIIp+f41TXjqG0D3bZg==
   dependencies:
     tslib "^2.3.0"
 
